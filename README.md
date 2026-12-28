@@ -7,7 +7,7 @@ A dark, near-monochrome theme for [Omarchy](https://omarchy.org/): charcoal grey
 ## Install
 
 ```bash
-omarchy theme install https://github.com/smetak13/omarchy-blood-eclipse-theme
+omarchy theme install https://github.com/gitpro-cipher/Omarchy-Red.git
 ```
 
 Or open the Omarchy menu (Super + Alt + Space) → Install → Style → Theme and paste the URL.
@@ -24,11 +24,9 @@ Or open the Omarchy menu (Super + Alt + Space) → Install → Style → Theme a
 
 ## Backgrounds
 
-- `1-skyline-city.jpg` – fog-drowned city under a red moon
-- `2-castle-lake.jpg` – a castle on a misty lake, mirrored under the blood moon
-- `3-japan-artistic.jpg` – ink-wash Mount Fuji and lakeside pagoda framed by red maple leaves and a red sun
-- `4-red-samurai-desktop.jpg` – samurai drawing a katana before a cracked crimson sun on a dark backdrop
-- `5-red-samurai-desktop.png` – lone samurai silhouette with two swords against a glowing red-and-black sky
+- `1-japan-artistic.jpg` – ink-wash Mount Fuji and lakeside pagoda framed by red maple leaves and a red sun
+- `2-red-samurai-desktop.jpg` – samurai drawing a katana before a cracked crimson sun on a dark backdrop
+- `3-red-samurai-desktop.png` – lone samurai silhouette with two swords against a glowing red-and-black sky
 
 ## License
 
