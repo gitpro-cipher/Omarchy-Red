@@ -1,8 +1,8 @@
-# Blood Eclipse
+# RED JAPAN
 
 A dark, near-monochrome theme for [Omarchy](https://omarchy.org/): charcoal greys, a cold slate blue and blood red.
 
-![Blood Eclipse preview](preview.png)
+![RED JAPAN](preview.png)
 
 ## Install
 
